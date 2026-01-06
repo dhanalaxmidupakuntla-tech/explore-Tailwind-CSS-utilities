@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Basics Exploration</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="bg-blue-600 text-white p-4 flex flex-col md:flex-row md:justify-between">
+    <h1 class="font-bold text-lg">Tailwind Assignment</h1>
+    <div class="flex flex-col md:flex-row md:space-x-6">
+      <a href="#" class="hover:text-yellow-300">Home</a>
+      <a href="#" class="hover:text-yellow-300">Features</a>
+      <a href="#" class="hover:text-yellow-300">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="p-6 text-center">
+    <h2 class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500
+               text-xl md:text-3xl lg:text-5xl mb-4">
+      Tailwind CSS Basics
+    </h2>
+
+    <div class="w-64 mx-auto overflow-hidden rounded shadow-lg">
+      <img
+        src="https://via.placeholder.com/400"
+        class="transition-transform duration-300 hover:scale-105"
+        alt="hero"
+      />
+    </div>
+  </section>
+
+  <!-- ================= BUTTON ================= -->
+  <section class="p-6 text-center">
+    <button
+      class="px-6 py-2 rounded bg-gray-200 hover:bg-gray-300 active:bg-gray-400 transition">
+      Click Me
+    </button>
+  </section>
+
+  <!-- ================= LIST ================= -->
+  <section class="p-6">
+    <ul class="list-disc list-inside pl-5 space-y-2">
+      <li class="hover:text-blue-600">Tailwind Utilities</li>
+      <li class="hover:text-blue-600">Responsive Design</li>
+      <li class="hover:text-blue-600">Hover & Focus States</li>
+    </ul>
+  </section>
+
+  <!-- ================= CARD COMPONENT ================= -->
+  <section class="p-6 flex justify-center">
+    <div class="bg-white shadow-lg rounded p-5 w-72">
+      <img alt="image" src="https://via.placeholder.com/300" class="rounded mb-3" />
+      <h3 class="font-semibold text-lg">Card Title</h3>
+      <p class="text-gray-600 text-sm my-2">
+        This is a simple card component using Tailwind CSS.
+      </p>
+      <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+        Read More
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= GRID LAYOUT ================= -->
+  <section class="p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="bg-white p-4 shadow rounded">Grid Card 1</div>
+    <div class="bg-white p-4 shadow rounded">Grid Card 2</div>
+    <div class="bg-white p-4 shadow rounded">Grid Card 3</div>
+    <div class="bg-white p-4 shadow rounded">Grid Card 4</div>
+    <div class="bg-white p-4 shadow rounded">Grid Card 5</div>
+    <div class="bg-white p-4 shadow rounded">Grid Card 6</div>
+  </section>
+
+  <!-- ================= TABLE ================= -->
+  <section class="p-6 overflow-x-auto">
+    <table class="w-full border border-gray-300">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="border p-2">Name</th>
+          <th class="border p-2">Role</th>
+          <th class="border p-2">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="hover:bg-gray-100">
+          <td class="border p-2">A</td>
+          <td class="border p-2">Admin</td>
+          <td class="border p-2">Active</td>
+        </tr>
+        <tr class="bg-gray-50 hover:bg-gray-100">
+          <td class="border p-2">B</td>
+          <td class="border p-2">User</td>
+          <td class="border p-2">Inactive</td>
+        </tr>
+        <tr class="hover:bg-gray-100">
+          <td class="border p-2">C</td>
+          <td class="border p-2">User</td>
+          <td class="border p-2">Active</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ================= FORM ================= -->
+  <section class="p-6 flex justify-center">
+    <form class="bg-white p-6 shadow rounded w-full max-w-sm space-y-4">
+      <input
+        type="text"
+        placeholder="Name"
+        class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+      <input
+        type="email"
+        placeholder="Email"
+        class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+      <input
+        type="password"
+        placeholder="Password"
+        class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+      <button type="button"
+        class="w-full bg-green-500 text-white py-2 rounded hover:bg-green-600">
+        Submit
+      </button>
+    </form>
+  </section>
+
+</body>
+</html>
+
+\| 
